@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ReLoop | Campus Circular Marketplace</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="ReLoop home">
+        <span class="brand-mark">R</span>
+        <span>ReLoop</span>
+      </a>
+      <nav class="nav">
+        <a href="#marketplace">Marketplace</a>
+        <a href="#how">How it works</a>
+        <a href="#profile">Profile</a>
+      </nav>
+      <div class="top-actions">
+        <button class="icon-button" id="themeToggle" type="button" title="Toggle dark mode" aria-label="Toggle dark mode">
+          <span>DM</span>
+        </button>
+        <button class="ghost-button" id="loginOpen" type="button">Login</button>
+        <button class="primary-button" id="signupOpen" type="button">Sign up</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">Campus circular marketplace</p>
+          <h1>Reuse. ReLoop. Revive Campus Life.</h1>
+          <p class="hero-text">
+            A student-first marketplace where unused books, cycles, electronics, and hostel essentials find a second life across campus.
+          </p>
+          <div class="hero-badges" aria-label="ReLoop trust markers">
+            <span>Verified students</span>
+            <span>Eco-points rewards</span>
+            <span>Fast campus pickup</span>
+          </div>
+          <div class="hero-actions">
+            <a class="primary-button" href="#marketplace">Explore items</a>
+            <a class="secondary-button" href="#add">List an item</a>
+          </div>
+          <div class="impact-strip">
+            <div>
+              <strong id="impactItems">0</strong>
+              <span>items in motion</span>
+            </div>
+            <div>
+              <strong>2.4t</strong>
+              <span>estimated waste avoided</span>
+            </div>
+            <div>
+              <strong id="impactUsers">0</strong>
+              <span>eco champions</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-panel" aria-label="Featured social marketplace preview">
+          <div class="hero-card-backdrop"></div>
+          <div class="floating-card card-large">
+            <img src="/assets/item-cycle.svg" alt="Campus cycle" />
+            <div>
+              <span class="pill">Exchange ready</span>
+              <h2>Campus Cruiser Cycle</h2>
+              <p>Swap, reuse, ride greener.</p>
+            </div>
+          </div>
+          <div class="face-stack" aria-label="Trusted students on ReLoop">
+            <img src="/assets/avatar-maya.svg" alt="Maya avatar" />
+            <img src="/assets/avatar-arjun.svg" alt="Arjun avatar" />
+            <img src="/assets/avatar-nina.svg" alt="Nina avatar" />
+            <span>+48 trusted students</span>
+          </div>
+          <div class="mini-metric">
+            <strong>+350</strong>
+            <span>eco-points this week</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="section-heading">
+          <p class="eyebrow">About ReLoop</p>
+          <h2>Made for students who want less clutter and more campus impact.</h2>
+        </div>
+        <div class="about-grid">
+          <article>
+            <span class="feature-icon">R</span>
+            <h3>Keep useful things moving</h3>
+            <p>List unused items before they become waste, and help another student save money.</p>
+          </article>
+          <article>
+            <span class="feature-icon">ID</span>
+            <h3>Meet the person behind every listing</h3>
+            <p>Profiles and faces make exchanges feel safer, warmer, and more accountable.</p>
+          </article>
+          <article>
+            <span class="feature-icon">XP</span>
+            <h3>Earn eco-points</h3>
+            <p>Every listing, sale, reuse, and exchange builds a visible sustainability score.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split-section" id="how">
+        <div>
+          <p class="eyebrow">How it works</p>
+          <h2>List, connect, exchange, and climb the campus leaderboard.</h2>
+        </div>
+        <div class="steps">
+          <article>
+            <span>01</span>
+            <h3>Upload an item</h3>
+            <p>Add photos, condition, category, and whether you want money, a swap, or a free pickup.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Chat or request</h3>
+            <p>Interested buyers can send a request and start a lightweight campus exchange flow.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Earn impact</h3>
+            <p>Eco-points reward listing, selling, reusing, and exchanging items.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section points-section">
+        <div class="section-heading">
+          <p class="eyebrow">Eco-points system</p>
+          <h2>Small reuse actions become visible campus status.</h2>
+        </div>
+        <div class="points-grid">
+          <div class="points-card">
+            <strong>+80</strong>
+            <span>List an item</span>
+          </div>
+          <div class="points-card">
+            <strong>+140</strong>
+            <span>Complete a sale</span>
+          </div>
+          <div class="points-card">
+            <strong>+100</strong>
+            <span>Reuse an item</span>
+          </div>
+          <div class="points-card">
+            <strong>+30</strong>
+            <span>Request responsibly</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section marketplace-section" id="marketplace">
+        <div class="marketplace-header">
+          <div>
+            <p class="eyebrow">Marketplace</p>
+            <h2>Fresh finds from your campus loop.</h2>
+          </div>
+          <div class="filters" id="filters">
+            <button class="filter-button active" type="button" data-category="All">All</button>
+            <button class="filter-button" type="button" data-category="Books">Books</button>
+            <button class="filter-button" type="button" data-category="Cycles">Cycles</button>
+            <button class="filter-button" type="button" data-category="Electronics">Electronics</button>
+            <button class="filter-button" type="button" data-category="Hostel">Hostel</button>
+          </div>
+        </div>
+        <div class="market-grid" id="marketGrid"></div>
+      </section>
+
+      <section class="section dashboard-section" id="profile">
+        <div class="profile-card" id="profileCard">
+          <div class="empty-profile">
+            <img src="/assets/avatar-tara.svg" alt="Student avatar" />
+            <div>
+              <p class="eyebrow">Your profile</p>
+              <h2>Login to see your eco-points, listings, purchases, and notifications.</h2>
+              <button class="primary-button" type="button" id="profileLogin">Login or sign up</button>
+            </div>
+          </div>
+        </div>
+        <aside class="leaderboard">
+          <div class="section-heading compact">
+            <p class="eyebrow">Leaderboard</p>
+            <h2>Top eco users</h2>
+          </div>
+          <div id="leaderboardList"></div>
+        </aside>
+      </section>
+
+      <section class="section add-section" id="add">
+        <div class="section-heading">
+          <p class="eyebrow">Add item</p>
+          <h2>Put something useful back into the campus loop.</h2>
+        </div>
+        <form class="add-form" id="addItemForm">
+          <label>
+            <span>Item image</span>
+            <input type="file" name="image" accept="image/*" />
+          </label>
+          <label>
+            <span>Title</span>
+            <input type="text" name="title" placeholder="Scientific calculator" required />
+          </label>
+          <label class="wide">
+            <span>Description</span>
+            <textarea name="description" placeholder="Tell students what makes this item useful..." required></textarea>
+          </label>
+          <label>
+            <span>Category</span>
+            <select name="category" required>
+              <option>Books</option>
+              <option>Cycles</option>
+              <option>Electronics</option>
+              <option>Hostel</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label>
+            <span>Condition</span>
+            <select name="condition" required>
+              <option>Like new</option>
+              <option>Excellent</option>
+              <option>Good</option>
+              <option>Gently used</option>
+              <option>Fair</option>
+            </select>
+          </label>
+          <label>
+            <span>Price</span>
+            <input type="text" name="price" placeholder="Rs 500 or Free" />
+          </label>
+          <label class="toggle-row">
+            <input type="checkbox" name="exchangeOnly" />
+            <span>Open to exchange</span>
+          </label>
+          <button class="primary-button wide" type="submit">Publish listing</button>
+        </form>
+      </section>
+    </main>
+
+    <div class="modal" id="authModal" aria-hidden="true">
+      <div class="modal-panel">
+        <button class="close-button" id="closeAuth" type="button" aria-label="Close">x</button>
+        <div class="auth-tabs">
+          <button class="auth-tab active" type="button" data-auth="login">Login</button>
+          <button class="auth-tab" type="button" data-auth="signup">Sign up</button>
+        </div>
+        <form class="auth-form active" id="loginForm">
+          <h2>Welcome back</h2>
+          <p>Demo accounts use password <strong>password123</strong>.</p>
+          <input type="email" name="email" placeholder="maya@campus.edu" required />
+          <input type="password" name="password" placeholder="Password" required />
+          <button class="primary-button" type="submit">Login</button>
+        </form>
+        <form class="auth-form" id="signupForm">
+          <h2>Join ReLoop</h2>
+          <p>Create a campus profile with a friendly avatar and starter eco-points.</p>
+          <input type="text" name="name" placeholder="Your name" required />
+          <input type="email" name="email" placeholder="you@campus.edu" required />
+          <input type="password" name="password" placeholder="Password" required />
+          <button class="primary-button" type="submit">Create account</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+    <script src="/app.js"></script>
+  </body>
+</html>

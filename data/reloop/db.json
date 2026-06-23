@@ -1,0 +1,139 @@
+{
+  "users": [
+    {
+      "id": "u_maya",
+      "name": "Maya Rao",
+      "email": "maya@campus.edu",
+      "passwordHash": "$2a$10$iYt4yfbfm89pcPUxUlr0HOw3gyIwVwtnsNIyGZPTcfcNwUAqtqCte",
+      "avatar": "/assets/avatar-maya.svg",
+      "ecoPoints": 870,
+      "purchasedItems": [
+        "i_calc"
+      ]
+    },
+    {
+      "id": "u_arjun",
+      "name": "Arjun Mehta",
+      "email": "arjun@campus.edu",
+      "passwordHash": "$2a$10$Y6bzKz0.aSVVH2DB5gTQ9edtOO6dUP/pX0ok7ceKyE31HQZM40m.q",
+      "avatar": "/assets/avatar-arjun.svg",
+      "ecoPoints": 760,
+      "purchasedItems": []
+    },
+    {
+      "id": "u_nina",
+      "name": "Nina Das",
+      "email": "nina@campus.edu",
+      "passwordHash": "$2a$10$kFX1Zcug.r8cmWrwx6HLXelNHUUn6HjnIkAaZEVFgjuW4uYRVMyyu",
+      "avatar": "/assets/avatar-nina.svg",
+      "ecoPoints": 690,
+      "purchasedItems": [
+        "i_desk"
+      ]
+    },
+    {
+      "id": "u_kabir",
+      "name": "Kabir Singh",
+      "email": "kabir@campus.edu",
+      "passwordHash": "$2a$10$0/S011MhqR674clCcARPeOxXYcRNRy9.w1pvzCZUYn5q7YIWePQQC",
+      "avatar": "/assets/avatar-kabir.svg",
+      "ecoPoints": 520,
+      "purchasedItems": []
+    }
+  ],
+  "items": [
+    {
+      "id": "i_books",
+      "title": "Engineering Mechanics Book Set",
+      "description": "Clean first-year reference set with notes tucked in. Great for exam season.",
+      "category": "Books",
+      "price": "₹450",
+      "condition": "Like new",
+      "image": "/assets/item-books.svg",
+      "sellerId": "u_maya",
+      "status": "available",
+      "createdAt": "2026-05-21T10:10:00.000Z"
+    },
+    {
+      "id": "i_cycle",
+      "title": "Campus Cruiser Cycle",
+      "description": "Recently serviced single-speed cycle with basket and lock.",
+      "category": "Cycles",
+      "price": "Exchange",
+      "condition": "Good",
+      "image": "/assets/item-cycle.svg",
+      "sellerId": "u_arjun",
+      "status": "available",
+      "createdAt": "2026-05-24T11:00:00.000Z"
+    },
+    {
+      "id": "i_lamp",
+      "title": "Hostel Study Lamp",
+      "description": "Warm light lamp with three modes. Perfect for late-night lab reports.",
+      "category": "Hostel",
+      "price": "Free",
+      "condition": "Gently used",
+      "image": "/assets/item-lamp.svg",
+      "sellerId": "u_nina",
+      "status": "available",
+      "createdAt": "2026-05-30T18:45:00.000Z"
+    },
+    {
+      "id": "i_headphones",
+      "title": "Noise-Canceling Headphones",
+      "description": "Comfortable over-ear headphones, includes case and charging cable.",
+      "category": "Electronics",
+      "price": "₹1,200",
+      "condition": "Excellent",
+      "image": "/assets/item-headphones.svg",
+      "sellerId": "u_kabir",
+      "status": "available",
+      "createdAt": "2026-06-02T09:20:00.000Z"
+    },
+    {
+      "id": "i_calc",
+      "title": "Scientific Calculator",
+      "description": "Reliable calculator approved for most department exams.",
+      "category": "Electronics",
+      "price": "₹300",
+      "condition": "Good",
+      "image": "/assets/item-calculator.svg",
+      "sellerId": "u_arjun",
+      "buyerId": "u_maya",
+      "status": "sold",
+      "createdAt": "2026-05-18T08:05:00.000Z"
+    },
+    {
+      "id": "i_desk",
+      "title": "Foldable Bed Desk",
+      "description": "Compact desk for hostel rooms, works well for laptop study sessions.",
+      "category": "Hostel",
+      "price": "₹250",
+      "condition": "Fair",
+      "image": "/assets/item-desk.svg",
+      "sellerId": "u_kabir",
+      "buyerId": "u_nina",
+      "status": "sold",
+      "createdAt": "2026-05-14T16:00:00.000Z"
+    }
+  ],
+  "requests": [
+    {
+      "id": "r_1",
+      "itemId": "i_cycle",
+      "buyerId": "u_nina",
+      "sellerId": "u_arjun",
+      "message": "Can I swap it for a mini induction kettle?",
+      "createdAt": "2026-06-12T13:00:00.000Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n_1",
+      "userId": "u_arjun",
+      "text": "Nina requested your Campus Cruiser Cycle.",
+      "createdAt": "2026-06-12T13:00:00.000Z",
+      "read": false
+    }
+  ]
+}
